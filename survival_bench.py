@@ -1268,14 +1268,15 @@ def run_figs(prof, profile):
     d = outdir(profile)
     if (d / "fig1_mean_curves.csv").exists():
         c = pd.read_csv(d / "fig1_mean_curves.csv")
-        cf = sorted(c.config.unique()); n = len(cf)
-        fig, axs = plt.subplots(1, n, figsize=(2.6 * n, 2.6), sharey=True)
-        for ax, name in zip(np.atleast_1d(axs), cf):
-            for m, ls in [("unit", "-"), ("ind", "--"), ("tuple", ":")]:
+        cf = [x for x in ["T-sup", "T-ord", "T-clk", "L-ts", "L-yr", "L-sal"] if x in set(c.config)]
+        fig, axs = plt.subplots(2, 3, figsize=(9, 5.4), sharey=True)
+        for ax, name in zip(axs.flat, cf):
+            for m, ls, lab in [("unit", "-", "unit model"), ("ind", "--", "independence model"), ("tuple", ":", "tuple model")]:
                 s = c[(c.config == name) & (c.model == m)]
-                ax.plot(s.theta, s["mean"], ls, label=m)
-            ax.set_title(name, fontsize=9); ax.set_xlabel("severity θ")
-        np.atleast_1d(axs)[0].set_ylabel("mean survival"); np.atleast_1d(axs)[0].legend(fontsize=7)
+                ax.plot(s.theta, s["mean"], ls, label=lab)
+            ax.set_title(name, fontsize=10); ax.set_xlabel("severity θ")
+        for ax in axs[:, 0]: ax.set_ylabel("mean survival")
+        axs.flat[0].legend(fontsize=8, loc="lower left")
         fig.tight_layout(); fig.savefig(d / "fig1_mean_curves.pdf"); plt.close(fig)
     if (d / "rq1_skew_summary.csv").exists():
         r = pd.read_csv(d / "rq1_skew_summary.csv").dropna(subset=["zipf_s"])
@@ -1287,14 +1288,16 @@ def run_figs(prof, profile):
     if (d / "rq3_hardening.csv").exists():
         h = pd.read_csv(d / "rq3_hardening.csv")
         g = h.groupby(["config", "strategy", "k"]).saved.mean().reset_index()
-        cf = sorted(g.config.unique()); n = len(cf)
-        fig, axs = plt.subplots(1, n, figsize=(2.6 * n, 2.6))
-        for ax, name in zip(np.atleast_1d(axs), cf):
-            for s in sorted(g.strategy.unique()):
+        cf = [x for x in ["T-sup", "T-ord", "T-clk", "L-ts", "L-yr", "L-sal"] if x in set(g.config)]
+        names = {"survival_greedy": "survival-greedy", "resilience": "resilience-guided", "frequency": "frequency", "random": "random"}
+        fig, axs = plt.subplots(2, 3, figsize=(9, 5.4))
+        for ax, name in zip(axs.flat, cf):
+            for s in ["survival_greedy", "resilience", "frequency", "random"]:
                 x = g[(g.config == name) & (g.strategy == s)]
-                ax.plot(x.k, x.saved, "o-", ms=3, label=s)
-            ax.set_title(name, fontsize=9); ax.set_xlabel("budget k")
-        np.atleast_1d(axs)[0].set_ylabel("answers kept per refresh"); np.atleast_1d(axs)[0].legend(fontsize=6)
+                if len(x): ax.plot(x.k, x.saved, "o-", ms=3, label=names[s])
+            ax.set_title(name, fontsize=10); ax.set_xlabel("budget k")
+        for ax in axs[:, 0]: ax.set_ylabel("answers saved per refresh")
+        axs.flat[0].legend(fontsize=8)
         fig.tight_layout(); fig.savefig(d / "fig3_hardening.pdf"); plt.close(fig)
     if (d / "rq4_cost_accuracy.csv").exists():
         r = pd.read_csv(d / "rq4_cost_accuracy.csv")

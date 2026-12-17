@@ -1,0 +1,7 @@
+config,theorem7_condition,units,planning_worlds,greedy_gain,bound_gain,certified_ratio,greedy_outside_pool_best_gain
+T-sup,False,1000,500,0.082,,,58
+T-ord,True,150000,500,0.242,1.536,0.15755208333333334,134
+T-clk,False,1000,500,1.768,,,180
+L-ts,True,1038,500,27.114,50.944,0.5322314698492462,1767
+L-yr,True,36,500,237.904,347.142,0.6853218567617863,6030
+L-sal,False,67,500,354.276,,,15058

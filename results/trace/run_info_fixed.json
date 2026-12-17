@@ -1,0 +1,10 @@
+{
+ "stage": "fixed",
+ "seconds": 1007.4492192268372,
+ "plan_sha256": "12793e34d539e1eef262f3ec3eaacffc920d0e05fb15eee6b145fd356e303c0e",
+ "seed": 51225,
+ "n_place": 20,
+ "prior_alpha": 1.3486581847271424,
+ "prior_beta": 71.23154240838643,
+ "pbar": 0.01858162658281635
+}

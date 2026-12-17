@@ -1,0 +1,2 @@
+logauc_unit - resilience_facts: +0.029 [+0.003, +0.073] (B=300)
+logauc_unit - witness_count: +0.042 [+0.011, +0.081] (B=300)

@@ -1,0 +1,7 @@
+numpy>=2.0
+pandas>=2.0
+scipy>=1.11
+duckdb>=1.0
+tpchgen-cli==4.0.0
+lahman==0.0.1
+matplotlib>=3.8

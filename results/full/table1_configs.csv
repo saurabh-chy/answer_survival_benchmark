@@ -1,0 +1,7 @@
+config,dataset,query,grouping,tractable,answers,facts,units,branches,leaves,supports_median,supports_p90,share_answers_with_shared_factors,answers_total,mean_realised_fail,frac_never_fail,largest_resilience_tie_share
+T-sup,TPC-H,"Q2(c) :- Orders(o,c), Lineitem(o,s)",Lineitem by supplier,False,5000,749389,1000,74802,298314,56.0,97.0,0.6888,10000,8.139999999999808e-05,0.9534,0.0698
+T-ord,TPC-H,"Q2(c) :- Orders(o,c), Lineitem(o,s)",Lineitem by order,True,5000,749389,150000,74885,299119,56.0,97.0,0.0,10000,0.002499099999999981,0.3642,0.0698
+T-clk,TPC-H,"Q2(c) :- Orders(o,c,k), Lineitem(o,s)",Orders by clerk,False,5000,749389,1000,74541,297786,56.0,98.0,0.1112,10000,0.002288699999999979,0.341,0.0652
+L-ts,Lahman,"Q4(p) :- Batting(p,y,t,i)",Batting by team-season,True,5000,46535,1038,27986,27999,4.0,13.0,0.0,8193,0.08645719999999998,0.037,0.1898
+L-yr,Lahman,"Q4(p) :- Batting(p,y,t,i)",Batting by season,True,5000,46535,36,26034,28296,4.0,13.0,0.0,8193,0.087477,0.0258,0.1904
+L-sal,Lahman,"Q5(p) :- Batting(p,y,t,i), Salaries(y,t,p)","Batting by season, Salaries by team",False,4989,50873,67,25432,25441,4.0,11.0,0.6873120865904991,4989,0.2545071156544398,0.0,0.24353577871316898

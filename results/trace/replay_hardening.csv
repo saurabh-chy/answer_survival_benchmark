@@ -1,0 +1,61 @@
+config,k,strategy,base_lost,saved,saved_se
+T-sup,10,frequency,0.0,0.0,0.0
+T-sup,10,resilience,0.0,0.0,0.0
+T-sup,10,survival-greedy (model from 2024),0.0,0.0,0.0
+T-sup,10,survival-greedy (planned model),0.0,0.0,0.0
+T-sup,10,random,0.0,0.0,0.0
+T-sup,20,frequency,0.0,0.0,0.0
+T-sup,20,resilience,0.0,0.0,0.0
+T-sup,20,survival-greedy (model from 2024),0.0,0.0,0.0
+T-sup,20,survival-greedy (planned model),0.0,0.0,0.0
+T-sup,20,random,0.0,0.0,0.0
+T-ord,10,frequency,0.012,0.0,0.0
+T-ord,10,resilience,0.012,0.0,0.0
+T-ord,10,survival-greedy (model from 2024),0.012,0.0,0.0
+T-ord,10,survival-greedy (planned model),0.012,0.001,0.0007069298939339522
+T-ord,10,random,0.012,0.0,0.0
+T-ord,20,frequency,0.012,0.0,0.0
+T-ord,20,resilience,0.012,0.001,0.0007069298939339522
+T-ord,20,survival-greedy (model from 2024),0.012,0.0,0.0
+T-ord,20,survival-greedy (planned model),0.012,0.001,0.0007069298939339522
+T-ord,20,random,0.012,0.0,0.0
+T-clk,10,frequency,0.018,0.0,0.0
+T-clk,10,resilience,0.018,0.0,0.0
+T-clk,10,survival-greedy (model from 2024),0.018,0.0,0.0
+T-clk,10,survival-greedy (planned model),0.018,0.0005,0.0005
+T-clk,10,random,0.018,0.0001,6.666666666666667e-05
+T-clk,20,frequency,0.018,0.0,0.0
+T-clk,20,resilience,0.018,0.0,0.0
+T-clk,20,survival-greedy (model from 2024),0.018,0.0,0.0
+T-clk,20,survival-greedy (planned model),0.018,0.001,0.0007069298939339522
+T-clk,20,random,0.018,5e-05,4.9999999999999996e-05
+L-ts,10,frequency,15.837,0.3525,0.02096047580025049
+L-ts,10,resilience,15.837,0.7005,0.05023605981616121
+L-ts,10,survival-greedy (model from 2024),15.837,1.0405,0.06183317512284879
+L-ts,10,survival-greedy (planned model),15.837,0.986,0.059884848647623494
+L-ts,10,random,15.837,0.1682,0.01829696392544099
+L-ts,20,frequency,15.837,0.645,0.030934866784770476
+L-ts,20,resilience,15.837,1.6875,0.07791955854470621
+L-ts,20,survival-greedy (model from 2024),15.837,1.696,0.07229388081021312
+L-ts,20,survival-greedy (planned model),15.837,1.519,0.06970472634217294
+L-ts,20,random,15.837,0.28280000000000005,0.027601851789730018
+L-yr,10,frequency,14.832,4.096,0.2505848925897112
+L-yr,10,resilience,14.832,6.908,0.5019967812488364
+L-yr,10,survival-greedy (model from 2024),14.832,7.0505,0.4962999412561374
+L-yr,10,survival-greedy (planned model),14.832,6.804,0.49015142171384546
+L-yr,10,random,14.832,3.9949500000000002,0.23326776995547407
+L-yr,20,frequency,14.832,8.797,0.48146682196214224
+L-yr,20,resilience,14.832,10.134,0.5542301936504153
+L-yr,20,survival-greedy (model from 2024),14.832,10.775,0.5670974230620536
+L-yr,20,survival-greedy (planned model),14.832,10.352,0.5582601321853404
+L-yr,20,random,14.832,8.12205,0.2877434664766517
+L-sal,10,frequency,54.77,8.8355,0.563857417676432
+L-sal,10,resilience,54.77,12.9015,0.7970367197572019
+L-sal,10,survival-greedy (model from 2024),54.77,13.79,0.8498008771267436
+L-sal,10,survival-greedy (planned model),54.77,13.49,0.8431123111333343
+L-sal,10,random,54.77,8.6725,0.37402363264609056
+L-sal,20,frequency,54.77,19.1105,0.8683315292544367
+L-sal,20,resilience,54.77,21.6175,0.9892082001816672
+L-sal,20,survival-greedy (model from 2024),54.77,26.5495,1.1464944394216714
+L-sal,20,survival-greedy (planned model),54.77,25.0645,1.1217378560893325
+L-sal,20,random,54.77,16.222050000000003,0.3936444422882716

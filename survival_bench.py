@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-survival_bench.py (v1.1) -- experiments for Paper 2:
+survival_bench.py (v1.1) -- experiments for the paper
 "Which Query Answers Break First? Calibrated Survival Analysis of Relational
 Answers under Realistic Data Loss".
 
@@ -24,7 +24,8 @@ package versions, seeds, wall time and the SHA-256 of analysis_plan.md.
 Lineage model (shared by every query in the workload)
     answer a survives  iff  OR_b [ AND(branch factors of b) AND OR_l AND(leaf factors of l) ]
 A factor is a fact (retained w.p. 1 - kappa*theta) or an outage unit
-(retained w.p. 1 - theta).  Paper 1, Lemma 2, shows that hybrid unit loss is
+(retained w.p. 1 - theta).  Lemma 2 of the companion paper
+(Choudhary et al. (2026), "The Complexity of Query-Answer Survival under Correlated Data Loss") shows that hybrid unit loss is
 probabilistic evaluation of this lineage over independent factors.
 """
 from __future__ import annotations
@@ -359,7 +360,7 @@ def survival_independent(lin: Lineage, q, occ_q=None):
     """Survival when every OCCURRENCE of a factor is independent.
 
     With the true q this is the marginal-matched independence model
-    (= Esary-Proschan / dissociation upper bound, Paper 1 Prop. 5).
+    (= Esary-Proschan / dissociation upper bound, companion paper, Prop. 5).
     occ_q: optional (br_q, lf_q) overriding per-occurrence probabilities
     (used for the oblivious dissociation lower bound).
     Returns (A, g).
@@ -397,7 +398,7 @@ def occurrence_counts(lin: Lineage):
 
 
 def survival_lower_bound(lin: Lineage, q, counts=None):
-    """Oblivious conjunctive-dissociation lower bound (Paper 1, Sec. 8.3):
+    """Oblivious conjunctive-dissociation lower bound (companion paper, Sec. 8.3):
     a factor occurring k times gets k independent copies with 1-(1-q)^(1/k)."""
     bc, lc = counts if counts is not None else occurrence_counts(lin)
     if q.g > 8:
@@ -686,7 +687,7 @@ def tuple_attribution(lin: Lineage):
 
 
 # --------------------------------------------------------------------------
-# Curve summaries (Paper 1, Sec. 6.3)
+# Curve summaries (companion paper, Sec. 6.3)
 # --------------------------------------------------------------------------
 def critical_severity(S, grid):
     """theta* with S(theta*) = 1/2 by linear interpolation; 1.0 if never below 1/2,

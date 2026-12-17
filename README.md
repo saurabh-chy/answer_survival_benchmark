@@ -1,10 +1,10 @@
 # answer_survival_benchmark
 
-Code, data and results for **"Which Query Answers Break First? Calibrated Survival Analysis of Relational Answers under Realistic Data Loss"** (Paper 2).
+Code, data and results for **"Which Query Answers Break First? Calibrated Survival Analysis of Relational Answers under Realistic Data Loss"**.
 
 Saurabh Choudhary, Sachin Malhotra, Midhunchakkaravarthy Janarthanan
 
-Companion to *The complexity of query-answer survival under correlated data loss* (Paper 1; manuscript submitted for publication), whose reproducibility package is at https://github.com/saurabh-chy/answer_survival_reproducibility_package.
+Companion to *The complexity of query-answer survival under correlated data loss* (Choudhary, Malhotra & Janarthanan; manuscript submitted for publication), whose reproducibility package is at https://github.com/saurabh-chy/answer_survival_reproducibility_package.
 
 Version 1.2: confirmatory runs with `survival_bench.py` v1.1, exploratory analyses, and the real-failure validation (Section 8.6).
 

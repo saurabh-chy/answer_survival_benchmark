@@ -1,4 +1,6 @@
-"""trace.py - exploratory validation of Paper 2 on a real failure trace.
+"""trace.py - exploratory validation of the paper
+"Which Query Answers Break First? Calibrated Survival Analysis of Relational Answers under Realistic Data Loss"
+on a real failure trace.
 
 Backblaze Drive Stats 2024-2025 (failures.csv, population.csv produced by
 summarise_backblaze.ipynb).  A storage server ("pod") counts as failed in a

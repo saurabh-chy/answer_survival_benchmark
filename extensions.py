@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""extensions.py -- additional experiments for Paper 2 (exploratory, added after
-the main run).  Imports survival_bench.py unchanged.
+"""extensions.py -- additional, exploratory experiments for the paper
+"Which Query Answers Break First? Calibrated Survival Analysis of Relational Answers under Realistic Data Loss",
+added after the main run.  Imports survival_bench.py unchanged.
 
     python extensions.py calib    # Task C: calibrated probabilities
     python extensions.py ceiling  # noise ceiling and within-tie ranking
@@ -208,7 +209,8 @@ def run_skew():
 
 # ---------------------------------------------------------------- greedy vs online bound
 def run_bound():
-    """For configurations meeting Paper 1, Theorem 7(2) (one unit atom per residual,
+    """For configurations meeting Theorem 7(2) of Choudhary et al. (2026), "The Complexity of Query-Answer Survival under Correlated Data Loss"
+     (one unit atom per residual,
     at its root), the sample-average objective is a coverage function in every
     planning world, hence submodular; the online bound
     OPT_k <= f(G_k) + sum of the k largest marginal gains w.r.t. G_k

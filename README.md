@@ -9,6 +9,7 @@ Companion to *The complexity of query-answer survival under correlated data loss
 Version 1.2: confirmatory runs with `survival_bench.py` v1.1, exploratory analyses, and the real-failure validation (Section 8.6).
 
 ## Contents
+- `S1_paper2_notebook.ipynb`: supplementary notebook S1. Gives the commands that rerun every experiment and rebuilds every results table of the paper (Tables 2-15) from the released files; saved with its outputs.
 - `survival_bench.py` (v1.1): confirmatory pipeline (RQ1-RQ4, ablations, figures). v1.1 adds ORDER BY to the TPC-H lineage queries so that factor ids, and hence random draws, are deterministic.
 - `extensions.py`: exploratory analyses of Section 8 (`ceiling`, `skew`, `calib`, `bound`, `ties`).
 - `analysis_plan.md`: analysis plan v1.0 (7 Nov 2026). SHA-256 12793e34d539e1eef262f3ec3eaacffc920d0e05fb15eee6b145fd356e303c0e, recorded in every run_info file.

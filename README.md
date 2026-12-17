@@ -43,6 +43,13 @@ Version 1.2: confirmatory runs with `survival_bench.py` v1.1, exploratory analys
 Backblaze Drive Stats data: https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data (cite Backblaze as the source).
 
 
+
+## Pre-registered replication (Section 8.7)
+Registered on OSF before the 2026 data were accessed: https://osf.io/nz45c (plan: `confirmatory_plan.md`, SHA-256 5ecfd245...; code: `trace_confirm.py`, SHA-256 0e4bcfc4..., commit 0d58cb3).
+- `summarise_backblaze_2026_colab.ipynb` produced `trace/failures_2026.csv` and `trace/population_2026.csv` after registration.
+- `python trace_confirm.py confirm` produced `results/confirm_2025_to_2026/` (decisions in `decisions.json`; H1, H2 and H3 supported).
+- `results/confirm_dryrun_2024_to_2025/` is the pre-registration code check on already-analysed data.
+
 ## Data sources and licence
 - TPC-H data are generated locally with `tpchgen-cli`; the Baseball Databank comes from the `lahman` Python package. Neither is redistributed here.
 - `trace/failures.csv` and `trace/population.csv` are summaries of the Backblaze Drive Stats data (2024-2025), used with attribution to Backblaze, Inc.

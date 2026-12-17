@@ -1,0 +1,101 @@
+{
+ "tag": "2025_to_2026",
+ "train_year": 2025,
+ "eval_year": 2026,
+ "eval_weeks": 25,
+ "seconds": 1037.6136054992676,
+ "seed": 20261217,
+ "prior_alpha": 1.5891808369584701,
+ "prior_beta": 96.62101916759018,
+ "plan_sha256": "5ecfd2459796ce849d035f9d7e27c5c45c163cd73b148563e1bfe80703ce4971",
+ "code_sha256": "0e4bcfc44815a951156628b0820a38874e00d4f2065dd21507afa0ff87c385c9",
+ "decisions": {
+  "H1_supported": true,
+  "H1_detail": [
+   {
+    "config": "L-sal",
+    "baseline": "resilience_units",
+    "diff": 0.014205145974090838,
+    "ci_lo": 0.009827722587054197,
+    "ci_hi": 0.018695426897235714,
+    "p_one_sided": 0.0004997501249375312,
+    "p_holm": 0.0009995002498750624
+   },
+   {
+    "config": "L-psal",
+    "baseline": "resilience_units",
+    "diff": 0.019247436012566288,
+    "ci_lo": 0.011710351343636785,
+    "ci_hi": 0.026803613540585632,
+    "p_one_sided": 0.0004997501249375312,
+    "p_holm": 0.0009995002498750624
+   }
+  ],
+  "H2_supported": true,
+  "H2_detail": {
+   "n_pairs": 80,
+   "median_scaled_gain": 0.17582602933646574,
+   "mean_scaled_gain": 0.20550245215810095,
+   "wins": 48,
+   "ties": 7,
+   "wilcoxon_p": 0.00010668127347976911,
+   "per_config": {
+    "L-psal": {
+     "saved_pod-aware": 12.594,
+     "saved_homogeneous": 12.164,
+     "saved_resilience": 11.422,
+     "saved_frequency": 8.266
+    },
+    "L-sal": {
+     "saved_pod-aware": 22.104,
+     "saved_homogeneous": 15.3,
+     "saved_resilience": 14.748,
+     "saved_frequency": 10.318
+    },
+    "L-ts": {
+     "saved_pod-aware": 1.734,
+     "saved_homogeneous": 1.382,
+     "saved_resilience": 0.986,
+     "saved_frequency": 0.282
+    },
+    "L-yr": {
+     "saved_pod-aware": 7.078,
+     "saved_homogeneous": 6.51,
+     "saved_resilience": 6.692,
+     "saved_frequency": 3.644
+    }
+   }
+  },
+  "H3_supported": true,
+  "H3_detail": [
+   {
+    "config": "L-ts",
+    "obs_lost": 16.609999999999978,
+    "pred_lost": 15.591494298207,
+    "rel_err": -0.06131882611637447,
+    "rel_err_planned": 25.161366259927643
+   },
+   {
+    "config": "L-yr",
+    "obs_lost": 17.149499999999968,
+    "pred_lost": 16.164740614678088,
+    "rel_err": -0.05742204643411654,
+    "rel_err_planned": 25.102359027731563
+   },
+   {
+    "config": "L-sal",
+    "obs_lost": 60.703999999999965,
+    "pred_lost": 55.92039979460277,
+    "rel_err": -0.07880205926128749,
+    "rel_err_planned": 20.244354696744953
+   },
+   {
+    "config": "L-psal",
+    "obs_lost": 39.860999999999976,
+    "pred_lost": 35.662760080536515,
+    "rel_err": -0.10532199190846851,
+    "rel_err_planned": 18.16731137488699
+   }
+  ]
+ }
+}

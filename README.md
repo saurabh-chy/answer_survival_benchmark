@@ -50,6 +50,7 @@ Backblaze Drive Stats data: https://www.backblaze.com/cloud-storage/resources/ha
 Registered on OSF before the 2026 data were accessed: https://osf.io/nz45c (plan: `confirmatory_plan.md`, SHA-256 5ecfd245...; code: `trace_confirm.py`, SHA-256 0e4bcfc4..., commit 0d58cb3).
 - `summarise_backblaze_2026_colab.ipynb` produced `trace/failures_2026.csv` and `trace/population_2026.csv` after registration.
 - `python trace_confirm.py confirm` produced `results/confirm_2025_to_2026/` (decisions in `decisions.json`; H1, H2 and H3 supported).
+- `python week_bootstrap.py` (exploratory, not registered; about 15 min) recreates the registered refreshes and placements, reproduces the registered point estimates, and resamples the 25 test weeks to check robustness to the shared failure history: `results/confirm_2025_to_2026/week_bootstrap.json`. It does not modify `trace_confirm.py` or the plan.
 - `results/confirm_dryrun_2024_to_2025/` is the pre-registration code check on already-analysed data.
 
 ## Data sources and licence

@@ -22,8 +22,8 @@ Version 1.2: confirmatory runs with `survival_bench.py` v1.1, exploratory analys
     pip install -r requirements.txt
     python survival_bench.py selftest
     python survival_bench.py all --profile full      # about 1.5 h on 2 cores
-    python extensions.py ceiling|skew|calib|bound|ties
-    python trace.py stats|replay|fixed|boot          # about 45 min in total
+    python extensions.py ceiling     # likewise: skew, calib, bound, ties (one run each)
+    python trace.py stats            # likewise: replay, fixed, boot (about 45 min in total)
 
 ## Map from paper to files
 | Paper item | File |
